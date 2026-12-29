@@ -6,13 +6,13 @@
       "storePrice": 300,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/445303",
       "inStore": false,
-      "bid": 28601.0,
+      "bid": 28696.0,
       "ask": 94159.0,
-      "dayBidChange": 0.08790414606314188,
+      "dayBidChange": 0.003988524246028969,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.20750654395001267,
+      "weekBidChange": 0.10791089147137176,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:14:59.226192+00:00"
+      "lastUpdated": "2026-12-29T16:04:53.210017+00:00"
     },
     "Neck Tattoo": {
       "supply": 136.0,
@@ -22,11 +22,11 @@
       "inStore": false,
       "bid": 45231.0,
       "ask": 95260.0,
-      "dayBidChange": -0.0038760543528530843,
+      "dayBidChange": -0.0032833847509916264,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.5792946927374302,
+      "weekBidChange": 0.571503022722535,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:02.090034+00:00"
+      "lastUpdated": "2026-12-29T16:04:56.103370+00:00"
     },
     "Santa 2024 Hat": {
       "supply": 3235.0,
@@ -35,12 +35,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/328701",
       "inStore": false,
       "bid": 2120.0,
-      "ask": 3277.0,
+      "ask": 3274.0,
       "dayBidChange": -0.005628517823639775,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.03768967205090553,
+      "weekBidChange": 0.009043312708234174,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:04.959316+00:00"
+      "lastUpdated": "2026-12-29T16:04:58.939803+00:00"
     },
     "Santa 2024 Jacket": {
       "supply": 2075.0,
@@ -49,12 +49,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/849814",
       "inStore": false,
       "bid": 2243.0,
-      "ask": 4400.0,
+      "ask": 4396.0,
       "dayBidChange": 0.0040286481647269475,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.06580591420241566,
+      "weekBidChange": -0.1028,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:07.842530+00:00"
+      "lastUpdated": "2026-12-29T16:05:01.780540+00:00"
     },
     "Santa Trousers 2024": {
       "supply": 1968.0,
@@ -68,7 +68,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": -0.2897727272727273,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:10.738001+00:00"
+      "lastUpdated": "2026-12-29T16:05:04.663812+00:00"
     },
     "Valentines Bear Head 2025": {
       "supply": 2906.0,
@@ -82,7 +82,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": -0.015105740181268883,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:13.650116+00:00"
+      "lastUpdated": "2026-12-29T16:05:07.513912+00:00"
     },
     "Valentines Bear Top 2025": {
       "supply": 2276.0,
@@ -92,11 +92,11 @@
       "inStore": false,
       "bid": 770.0,
       "ask": 1441.0,
-      "dayBidChange": 0.005221932114882507,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.142433234421365,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:16.540107+00:00"
+      "lastUpdated": "2026-12-29T16:05:10.426617+00:00"
     },
     "Valentines Bear Trousers 2025": {
       "supply": 2173.0,
@@ -105,12 +105,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/606024",
       "inStore": false,
       "bid": 681.0,
-      "ask": 1671.0,
+      "ask": 1670.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:19.446777+00:00"
+      "lastUpdated": "2026-12-29T16:05:13.320380+00:00"
     },
     "Easter Bonnet 2025": {
       "supply": 3514.0,
@@ -124,7 +124,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:22.306724+00:00"
+      "lastUpdated": "2026-12-29T16:05:16.186054+00:00"
     },
     "Easter Dungarees 2025": {
       "supply": 2184.0,
@@ -136,9 +136,9 @@
       "ask": 855.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.0053475935828877,
+      "weekBidChange": 0.0017761989342806395,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:25.317658+00:00"
+      "lastUpdated": "2026-12-29T16:05:19.011348+00:00"
     },
     "Easter Slippers 2025": {
       "supply": 3195.0,
@@ -150,9 +150,9 @@
       "ask": 510.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.0,
+      "weekBidChange": -0.003861003861003861,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:28.217614+00:00"
+      "lastUpdated": "2026-12-29T16:05:21.885944+00:00"
     },
     "Wizard Hat": {
       "supply": 7316.0,
@@ -160,13 +160,13 @@
       "storePrice": 500,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/532424",
       "inStore": false,
-      "bid": 503.0,
-      "ask": 762.0,
-      "dayBidChange": 0.010040160642570281,
+      "bid": 693.0,
+      "ask": 726.0,
+      "dayBidChange": 0.39156626506024095,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.171334431630972,
+      "weekBidChange": 0.24640287769784172,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:31.065130+00:00"
+      "lastUpdated": "2026-12-29T16:05:24.768642+00:00"
     },
     "Wizard Beard": {
       "supply": 7384.0,
@@ -174,13 +174,13 @@
       "storePrice": 200,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/845847",
       "inStore": false,
-      "bid": 267.0,
-      "ask": 526.0,
-      "dayBidChange": -0.0037313432835820895,
+      "bid": 461.0,
+      "ask": 523.0,
+      "dayBidChange": 0.7201492537313433,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.036101083032490974,
+      "weekBidChange": 0.6642599277978339,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:33.903136+00:00"
+      "lastUpdated": "2026-12-29T16:05:27.632170+00:00"
     },
     "Wizard Gown": {
       "supply": 6189.0,
@@ -188,13 +188,13 @@
       "storePrice": 300,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/349443",
       "inStore": false,
-      "bid": 697.0,
-      "ask": 1232.0,
-      "dayBidChange": 0.0,
+      "bid": 1040.0,
+      "ask": 1226.0,
+      "dayBidChange": 0.4921090387374462,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.06942590120160214,
+      "weekBidChange": 0.3885180240320427,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:36.820237+00:00"
+      "lastUpdated": "2026-12-29T16:05:30.578601+00:00"
     },
     "Wizard Trousers": {
       "supply": 6035.0,
@@ -203,12 +203,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/665623",
       "inStore": false,
       "bid": 211.0,
-      "ask": 305.0,
+      "ask": 264.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.018604651162790697,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:39.745932+00:00"
+      "lastUpdated": "2026-12-29T16:05:33.412383+00:00"
     },
     "Shark Head": {
       "supply": 10878.0,
@@ -220,9 +220,9 @@
       "ask": 379.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.0975609756097561,
+      "weekBidChange": 0.09375,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:42.655426+00:00"
+      "lastUpdated": "2026-12-29T16:05:36.317808+00:00"
     },
     "Safety Glasses": {
       "supply": 8788.0,
@@ -236,7 +236,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": -0.12162162162162163,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:45.521106+00:00"
+      "lastUpdated": "2026-12-29T16:05:39.177976+00:00"
     },
     "Propane Helmet": {
       "supply": 4611.0,
@@ -244,13 +244,13 @@
       "storePrice": 1000,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/32928",
       "inStore": false,
-      "bid": 690.0,
-      "ask": 959.0,
-      "dayBidChange": -0.004329004329004329,
+      "bid": 570.0,
+      "ask": 650.0,
+      "dayBidChange": -0.1774891774891775,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.07133243606998654,
+      "weekBidChange": -0.23283983849259757,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:48.350501+00:00"
+      "lastUpdated": "2026-12-29T16:05:42.031325+00:00"
     },
     "Varsity Jacket": {
       "supply": 4494.0,
@@ -259,12 +259,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/973188",
       "inStore": false,
       "bid": 220.0,
-      "ask": 351.0,
-      "dayBidChange": 0.0045662100456621,
+      "ask": 349.0,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.14728682170542637,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:51.222904+00:00"
+      "lastUpdated": "2026-12-29T16:05:44.952607+00:00"
     },
     "Pumpkin Head 2025": {
       "supply": 5326.0,
@@ -272,13 +272,13 @@
       "storePrice": 1000,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/170833",
       "inStore": false,
-      "bid": 787.0,
+      "bid": 788.0,
       "ask": 1200.0,
-      "dayBidChange": 0.005108556832694764,
+      "dayBidChange": 0.002544529262086514,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.1454940282301846,
+      "weekBidChange": -0.212,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:54.093873+00:00"
+      "lastUpdated": "2026-12-29T16:05:47.847589+00:00"
     },
     "Halloween Hoodie 2025": {
       "supply": 4161.0,
@@ -287,12 +287,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/107467",
       "inStore": false,
       "bid": 914.0,
-      "ask": 1381.0,
+      "ask": 1374.0,
       "dayBidChange": -0.00760043431053203,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.009944751381215469,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:56.931758+00:00"
+      "lastUpdated": "2026-12-29T16:05:50.749224+00:00"
     },
     "Halloween Jeans 2025": {
       "supply": 8117.0,
@@ -301,12 +301,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/852862",
       "inStore": false,
       "bid": 208.0,
-      "ask": 370.0,
+      "ask": 322.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:15:59.819327+00:00"
+      "lastUpdated": "2026-12-29T16:05:53.625376+00:00"
     },
     "Skull Helmet": {
       "supply": 3372.0,
@@ -316,11 +316,11 @@
       "inStore": false,
       "bid": 2144.0,
       "ask": 2860.0,
-      "dayBidChange": -0.08920985556499575,
+      "dayBidChange": -0.0032543003254300326,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.08022308022308022,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:02.713222+00:00"
+      "lastUpdated": "2026-12-29T16:05:56.467678+00:00"
     },
     "Banana Slippers": {
       "supply": 8281.0,
@@ -328,13 +328,13 @@
       "storePrice": 150,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/850794",
       "inStore": false,
-      "bid": 260.0,
+      "bid": 267.0,
       "ask": 333.0,
-      "dayBidChange": 0.011673151750972763,
+      "dayBidChange": 0.038910505836575876,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.1390728476821192,
+      "weekBidChange": -0.11589403973509933,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:05.532499+00:00"
+      "lastUpdated": "2026-12-29T16:05:59.290809+00:00"
     },
     "Fisherman Cap": {
       "supply": 4637.0,
@@ -342,13 +342,13 @@
       "storePrice": 200,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/453903",
       "inStore": false,
-      "bid": 331.0,
+      "bid": 340.0,
       "ask": 492.0,
-      "dayBidChange": 0.0,
+      "dayBidChange": 0.027190332326283987,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.2633587786259542,
+      "weekBidChange": 0.03343465045592705,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:08.375487+00:00"
+      "lastUpdated": "2026-12-29T16:06:02.136718+00:00"
     },
     "Lifejacket": {
       "supply": 4719.0,
@@ -362,7 +362,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.005128205128205128,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:11.237422+00:00"
+      "lastUpdated": "2026-12-29T16:06:05.050268+00:00"
     },
     "Telecom Conspiracist Helmet": {
       "supply": 4774.0,
@@ -374,9 +374,9 @@
       "ask": 752.0,
       "dayBidChange": -0.002336448598130841,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.21072088724584104,
+      "weekBidChange": -0.10855949895615867,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:14.071476+00:00"
+      "lastUpdated": "2026-12-29T16:06:07.879739+00:00"
     },
     "Reindeer Head 2025": {
       "supply": 5004.0,
@@ -384,13 +384,13 @@
       "storePrice": 1000,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/370156",
       "inStore": false,
-      "bid": 600.0,
+      "bid": 602.0,
       "ask": 972.0,
-      "dayBidChange": 0.0,
+      "dayBidChange": 0.0033333333333333335,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.10846953937592868,
+      "weekBidChange": -0.10549777117384844,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:16.910418+00:00"
+      "lastUpdated": "2026-12-29T16:06:10.749020+00:00"
     },
     "Reindeer Top 2025": {
       "supply": 5187.0,
@@ -398,13 +398,13 @@
       "storePrice": 500,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/138885",
       "inStore": false,
-      "bid": 261.0,
+      "bid": 259.0,
       "ask": 422.0,
-      "dayBidChange": 0.0038461538461538464,
+      "dayBidChange": -0.0038461538461538464,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.36496350364963503,
+      "weekBidChange": -0.36982968369829683,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:19.815581+00:00"
+      "lastUpdated": "2026-12-29T16:06:13.573362+00:00"
     },
     "Reindeer Trousers 2025": {
       "supply": 6158.0,
@@ -418,7 +418,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": -0.2507836990595611,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:22.655076+00:00"
+      "lastUpdated": "2026-12-29T16:06:16.435795+00:00"
     },
     "Plague Doctor Mask": {
       "supply": 17227.0,
@@ -426,13 +426,13 @@
       "storePrice": 350,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/705168",
       "inStore": false,
-      "bid": 109.0,
-      "ask": 244.0,
-      "dayBidChange": 0.009259259259259259,
+      "bid": 111.0,
+      "ask": 236.0,
+      "dayBidChange": 0.01834862385321101,
       "daySupplyChange": 0.0,
-      "weekBidChange": 1.0185185185185186,
+      "weekBidChange": 1.018181818181818,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:25.486449+00:00"
+      "lastUpdated": "2026-12-29T16:06:19.287795+00:00"
     },
     "Faux hawk Hair": {
       "supply": 7040.0,
@@ -446,7 +446,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": -0.2972972972972973,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:28.419432+00:00"
+      "lastUpdated": "2026-12-29T16:06:22.129734+00:00"
     },
     "Tactical Backpack": {
       "supply": 7370.0,
@@ -454,13 +454,13 @@
       "storePrice": 450,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/114916",
       "inStore": false,
-      "bid": 250.0,
-      "ask": 306.0,
-      "dayBidChange": 0.0,
+      "bid": 234.0,
+      "ask": 300.0,
+      "dayBidChange": -0.064,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.06382978723404255,
+      "weekBidChange": -0.00425531914893617,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:31.246052+00:00"
+      "lastUpdated": "2026-12-29T16:06:25.132635+00:00"
     },
     "Lunar Shoes 2026": {
       "supply": 5496.0,
@@ -469,12 +469,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/465917",
       "inStore": false,
       "bid": 133.0,
-      "ask": 213.0,
+      "ask": 211.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.05,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:34.074929+00:00"
+      "lastUpdated": "2026-12-29T16:06:28.095409+00:00"
     },
     "Lunar Trousers 2026": {
       "supply": 6412.0,
@@ -488,7 +488,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": -0.2734375,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:36.934501+00:00"
+      "lastUpdated": "2026-12-29T16:06:30.928042+00:00"
     },
     "Lunar Jacket 2026": {
       "supply": 5219.0,
@@ -497,12 +497,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/332431",
       "inStore": false,
       "bid": 203.0,
-      "ask": 255.0,
+      "ask": 254.0,
       "dayBidChange": -0.004901960784313725,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:39.812705+00:00"
+      "lastUpdated": "2026-12-29T16:06:33.750656+00:00"
     },
     "Lunar Mask 2026": {
       "supply": 5966.0,
@@ -511,12 +511,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/502790",
       "inStore": false,
       "bid": 280.0,
-      "ask": 335.0,
+      "ask": 319.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.04436860068259386,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:42.760059+00:00"
+      "lastUpdated": "2026-12-29T16:06:36.642814+00:00"
     },
     "Short Parted Hair": {
       "supply": 1952.0,
@@ -530,7 +530,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.038461538461538464,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:45.644250+00:00"
+      "lastUpdated": "2026-12-29T16:06:39.504658+00:00"
     },
     "OG Pants - Red": {
       "supply": 7247.0,
@@ -539,12 +539,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/920120",
       "inStore": false,
       "bid": 64.0,
-      "ask": 122.0,
+      "ask": 119.0,
       "dayBidChange": -0.015384615384615385,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:48.669469+00:00"
+      "lastUpdated": "2026-12-29T16:06:42.406234+00:00"
     },
     "Crossbody Bag Shirt": {
       "supply": 7222.0,
@@ -554,11 +554,11 @@
       "inStore": false,
       "bid": 19.0,
       "ask": 101.0,
-      "dayBidChange": 0.35714285714285715,
+      "dayBidChange": 0.11764705882352941,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.62,
+      "weekBidChange": -0.6885245901639344,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:51.587729+00:00"
+      "lastUpdated": "2026-12-29T16:06:45.294139+00:00"
     },
     "Punk Helmet": {
       "supply": 21264.0,
@@ -567,12 +567,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/831783",
       "inStore": false,
       "bid": 35.0,
-      "ask": 40.0,
+      "ask": 53.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.14634146341463414,
+      "weekBidChange": -0.18604651162790697,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:54.544552+00:00"
+      "lastUpdated": "2026-12-29T16:06:48.174944+00:00"
     },
     "Brainy BRN-101": {
       "supply": 13823.0,
@@ -581,12 +581,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/409746",
       "inStore": false,
       "bid": 94.0,
-      "ask": 200.0,
+      "ask": 189.0,
       "dayBidChange": 0.010752688172043012,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.46285714285714286,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:16:57.542355+00:00"
+      "lastUpdated": "2026-12-29T16:06:51.014426+00:00"
     },
     "Vintage Design Crop Top": {
       "supply": 1696.0,
@@ -600,7 +600,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.34375,
       "weekSupplyChange": 0.0029568302779420462,
-      "lastUpdated": "2026-12-29T05:17:00.014969+00:00"
+      "lastUpdated": "2026-12-29T16:06:53.607806+00:00"
     },
     "Leopard Print Heel Boots": {
       "supply": 1615.0,
@@ -611,10 +611,10 @@
       "bid": 40.0,
       "ask": 107.0,
       "dayBidChange": 0.0,
-      "daySupplyChange": 0.0006195786864931846,
+      "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0018610421836228288,
-      "lastUpdated": "2026-12-29T05:17:02.631290+00:00"
+      "lastUpdated": "2026-12-29T16:06:56.031064+00:00"
     },
     "Frilly Bra": {
       "supply": 6278.0,
@@ -627,8 +627,8 @@
       "dayBidChange": 0.09090909090909091,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.2,
-      "weekSupplyChange": 0.0020750199521149242,
-      "lastUpdated": "2026-12-29T05:17:05.201761+00:00"
+      "weekSupplyChange": 0.001915097350781998,
+      "lastUpdated": "2026-12-29T16:06:58.422361+00:00"
     },
     "Black Modern Watch": {
       "supply": 6272.0,
@@ -638,25 +638,25 @@
       "inStore": true,
       "bid": 23.0,
       "ask": 70.0,
-      "dayBidChange": 0.0,
-      "daySupplyChange": 0.0007978299026647519,
-      "weekBidChange": -0.4523809523809524,
-      "weekSupplyChange": 0.0054504648925937805,
-      "lastUpdated": "2026-12-29T05:17:07.813016+00:00"
+      "dayBidChange": -0.5306122448979592,
+      "daySupplyChange": 0.00015946420028703555,
+      "weekBidChange": -0.5,
+      "weekSupplyChange": 0.005289309184164129,
+      "lastUpdated": "2026-12-29T16:07:00.788285+00:00"
     },
     "Love Heart Boxers": {
-      "supply": 10759.0,
-      "uniqueBuyers": 4654,
+      "supply": 10760.0,
+      "uniqueBuyers": 4655,
       "storePrice": 100,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/620659",
       "inStore": true,
-      "bid": 23.0,
-      "ask": 40.0,
-      "dayBidChange": 0.09523809523809523,
-      "daySupplyChange": 0.0001859254438969973,
-      "weekBidChange": -0.34285714285714286,
-      "weekSupplyChange": 0.001862370798025887,
-      "lastUpdated": "2026-12-29T05:17:10.324824+00:00"
+      "bid": 24.0,
+      "ask": 35.0,
+      "dayBidChange": 0.043478260869565216,
+      "daySupplyChange": 0.00018590816136828406,
+      "weekBidChange": -0.3142857142857143,
+      "weekSupplyChange": 0.00186219739292365,
+      "lastUpdated": "2026-12-29T16:07:03.192140+00:00"
     },
     "WW1 Helmet": {
       "supply": 2139.0,
@@ -665,12 +665,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/385242",
       "inStore": true,
       "bid": 60.0,
-      "ask": 131.0,
-      "dayBidChange": 0.0,
+      "ask": 351.0,
+      "dayBidChange": -0.45454545454545453,
       "daySupplyChange": 0.0004677268475210477,
       "weekBidChange": 0.25,
       "weekSupplyChange": 0.0023430178069353325,
-      "lastUpdated": "2026-12-29T05:17:12.843027+00:00"
+      "lastUpdated": "2026-12-29T16:07:05.610819+00:00"
     },
     "Racer Helmet": {
       "supply": 2126.0,
@@ -684,7 +684,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.22641509433962265,
       "weekSupplyChange": 0.001885014137606032,
-      "lastUpdated": "2026-12-29T05:17:15.601759+00:00"
+      "lastUpdated": "2026-12-29T16:07:08.000710+00:00"
     },
     "Grand Ball Gown": {
       "supply": 1263.0,
@@ -698,7 +698,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.6046511627906976,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:17:18.275614+00:00"
+      "lastUpdated": "2026-12-29T16:07:10.583441+00:00"
     },
     "Cowboy Hat": {
       "supply": 2794.0,
@@ -709,10 +709,10 @@
       "bid": 55.0,
       "ask": 209.0,
       "dayBidChange": 0.0,
-      "daySupplyChange": 0.00035803795202291446,
+      "daySupplyChange": 0.0,
       "weekBidChange": -0.21428571428571427,
       "weekSupplyChange": 0.0017927572606669057,
-      "lastUpdated": "2026-12-29T05:17:20.897674+00:00"
+      "lastUpdated": "2026-12-29T16:07:13.014342+00:00"
     },
     "Police Hat": {
       "supply": 1866.0,
@@ -721,12 +721,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/423924",
       "inStore": true,
       "bid": 70.0,
-      "ask": 211.0,
+      "ask": 231.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.06060606060606061,
       "weekSupplyChange": 0.0021482277121374865,
-      "lastUpdated": "2026-12-29T05:17:23.572241+00:00"
+      "lastUpdated": "2026-12-29T16:07:15.420927+00:00"
     },
     "Pirate": {
       "supply": 2385.0,
@@ -736,11 +736,11 @@
       "inStore": true,
       "bid": 124.0,
       "ask": 209.0,
-      "dayBidChange": 0.0,
+      "dayBidChange": -0.015873015873015872,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.9076923076923077,
+      "weekBidChange": 0.8787878787878788,
       "weekSupplyChange": 0.0021008403361344537,
-      "lastUpdated": "2026-12-29T05:17:26.095514+00:00"
+      "lastUpdated": "2026-12-29T16:07:17.850966+00:00"
     },
     "Fisherman": {
       "supply": 1741.0,
@@ -754,35 +754,35 @@
       "daySupplyChange": 0.0011500862564692352,
       "weekBidChange": 0.08,
       "weekSupplyChange": 0.005196304849884526,
-      "lastUpdated": "2026-12-29T05:17:28.654593+00:00"
+      "lastUpdated": "2026-12-29T16:07:20.266572+00:00"
     },
     "Chef Shirt": {
-      "supply": 2169.0,
-      "uniqueBuyers": 1492,
+      "supply": 2171.0,
+      "uniqueBuyers": 1493,
       "storePrice": 200,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/125889",
       "inStore": true,
       "bid": 42.0,
-      "ask": 77.0,
-      "dayBidChange": 0.07692307692307693,
-      "daySupplyChange": 0.00046125461254612545,
+      "ask": 92.0,
+      "dayBidChange": 0.0,
+      "daySupplyChange": 0.0013837638376383763,
       "weekBidChange": 0.3548387096774194,
-      "weekSupplyChange": 0.0023105360443622922,
-      "lastUpdated": "2026-12-29T05:17:31.258679+00:00"
+      "weekSupplyChange": 0.003234750462107209,
+      "lastUpdated": "2026-12-29T16:07:22.665879+00:00"
     },
     "Chef Hat": {
-      "supply": 2571.0,
-      "uniqueBuyers": 1619,
+      "supply": 2572.0,
+      "uniqueBuyers": 1620,
       "storePrice": 250,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/65001",
       "inStore": true,
       "bid": 43.0,
       "ask": 157.0,
-      "dayBidChange": 0.023809523809523808,
-      "daySupplyChange": 0.0,
+      "dayBidChange": 0.0,
+      "daySupplyChange": 0.00038895371450797355,
       "weekBidChange": 0.13157894736842105,
-      "weekSupplyChange": 0.0007785130400934215,
-      "lastUpdated": "2026-12-29T05:17:33.794340+00:00"
+      "weekSupplyChange": 0.0011677695601401323,
+      "lastUpdated": "2026-12-29T16:07:25.051579+00:00"
     },
     "Bandana Mask": {
       "supply": 4514.0,
@@ -793,24 +793,24 @@
       "bid": 71.0,
       "ask": 108.0,
       "dayBidChange": -0.013888888888888888,
-      "daySupplyChange": 0.0006650410108623365,
-      "weekBidChange": 0.8205128205128205,
-      "weekSupplyChange": 0.005569169079973268,
-      "lastUpdated": "2026-12-29T05:17:36.288014+00:00"
+      "daySupplyChange": 0.0004432624113475177,
+      "weekBidChange": 0.775,
+      "weekSupplyChange": 0.004673937235699978,
+      "lastUpdated": "2026-12-29T16:07:27.472154+00:00"
     },
     "Labcoat": {
-      "supply": 2667.0,
-      "uniqueBuyers": 2102,
+      "supply": 2668.0,
+      "uniqueBuyers": 2103,
       "storePrice": 400,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/57125",
       "inStore": true,
       "bid": 170.0,
       "ask": 282.0,
       "dayBidChange": 0.0,
-      "daySupplyChange": 0.002631578947368421,
+      "daySupplyChange": 0.0015015015015015015,
       "weekBidChange": 0.5740740740740741,
-      "weekSupplyChange": 0.009462528387585163,
-      "lastUpdated": "2026-12-29T05:17:38.932942+00:00"
+      "weekSupplyChange": 0.009458948164964056,
+      "lastUpdated": "2026-12-29T16:07:29.968459+00:00"
     },
     "Prison Jumpsuit": {
       "supply": 3694.0,
@@ -819,12 +819,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/3686",
       "inStore": true,
       "bid": 98.0,
-      "ask": 271.0,
+      "ask": 242.0,
       "dayBidChange": -0.010101010101010102,
-      "daySupplyChange": 0.00027078256160303275,
-      "weekBidChange": -0.02,
+      "daySupplyChange": 0.0,
+      "weekBidChange": -0.0297029702970297,
       "weekSupplyChange": 0.00027078256160303275,
-      "lastUpdated": "2026-12-29T05:17:41.455619+00:00"
+      "lastUpdated": "2026-12-29T16:07:32.341944+00:00"
     },
     "Hard Hat": {
       "supply": 35.0,
@@ -838,7 +838,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:17:44.429649+00:00"
+      "lastUpdated": "2026-12-29T16:07:35.196179+00:00"
     },
     "Aviator Helmet": {
       "supply": 6190.0,
@@ -852,7 +852,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.4,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:17:47.370153+00:00"
+      "lastUpdated": "2026-12-29T16:07:38.025161+00:00"
     },
     "Navy Check Raincoat with Cap": {
       "supply": 6589.0,
@@ -862,11 +862,11 @@
       "inStore": false,
       "bid": 103.0,
       "ask": 139.0,
-      "dayBidChange": 0.0,
+      "dayBidChange": -0.009615384615384616,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.01904761904761905,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:17:50.304035+00:00"
+      "lastUpdated": "2026-12-29T16:07:40.910112+00:00"
     },
     "Surgical Face Mask": {
       "supply": 8363.0,
@@ -874,13 +874,13 @@
       "storePrice": 150,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/971605",
       "inStore": false,
-      "bid": 88.0,
-      "ask": 101.0,
-      "dayBidChange": 0.0,
+      "bid": 85.0,
+      "ask": 97.0,
+      "dayBidChange": -0.03409090909090909,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.011235955056179775,
+      "weekBidChange": -0.0449438202247191,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:17:53.312891+00:00"
+      "lastUpdated": "2026-12-29T16:07:43.737126+00:00"
     },
     "Siren Hands": {
       "supply": 7956.0,
@@ -889,12 +889,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/221427",
       "inStore": false,
       "bid": 38.0,
-      "ask": 65.0,
-      "dayBidChange": 0.02702702702702703,
+      "ask": 62.0,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.2830188679245283,
+      "weekBidChange": -0.3090909090909091,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:17:56.213485+00:00"
+      "lastUpdated": "2026-12-29T16:07:46.578445+00:00"
     },
     "Gumball Machine": {
       "supply": 7387.0,
@@ -903,12 +903,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/236845",
       "inStore": false,
       "bid": 226.0,
-      "ask": 348.0,
+      "ask": 318.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.24666666666666667,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:17:59.170725+00:00"
+      "lastUpdated": "2026-12-29T16:07:49.433588+00:00"
     },
     "Sports Bandage": {
       "supply": 11515.0,
@@ -917,12 +917,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/949994",
       "inStore": false,
       "bid": 58.0,
-      "ask": 132.0,
-      "dayBidChange": 0.20833333333333334,
+      "ask": 121.0,
+      "dayBidChange": 0.09433962264150944,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.12121212121212122,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:02.084401+00:00"
+      "lastUpdated": "2026-12-29T16:07:52.277884+00:00"
     },
     "Cardboard King": {
       "supply": 2407.0,
@@ -931,12 +931,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/171425",
       "inStore": false,
       "bid": 7548.0,
-      "ask": 13929.0,
-      "dayBidChange": 0.0773622609192121,
+      "ask": 12802.0,
+      "dayBidChange": 0.03397260273972603,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0064,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:05.078120+00:00"
+      "lastUpdated": "2026-12-29T16:07:55.104434+00:00"
     },
     "The Loving Look": {
       "supply": 14672.0,
@@ -946,11 +946,11 @@
       "inStore": false,
       "bid": 75.0,
       "ask": 89.0,
-      "dayBidChange": 0.07142857142857142,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.041666666666666664,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:08.041206+00:00"
+      "lastUpdated": "2026-12-29T16:07:57.930926+00:00"
     },
     "Gold Earrings": {
       "supply": 6043.0,
@@ -964,7 +964,7 @@
       "daySupplyChange": 0.00016550810989738498,
       "weekBidChange": 0.04,
       "weekSupplyChange": 0.001657550140891762,
-      "lastUpdated": "2026-12-29T05:18:10.774864+00:00"
+      "lastUpdated": "2026-12-29T16:08:00.567937+00:00"
     },
     "Bandana Hair": {
       "supply": 2109.0,
@@ -975,10 +975,10 @@
       "bid": 34.0,
       "ask": 138.0,
       "dayBidChange": 0.0,
-      "daySupplyChange": 0.002376425855513308,
-      "weekBidChange": 0.4166666666666667,
+      "daySupplyChange": 0.0014245014245014246,
+      "weekBidChange": 0.36,
       "weekSupplyChange": 0.004764173415912339,
-      "lastUpdated": "2026-12-29T05:18:13.288134+00:00"
+      "lastUpdated": "2026-12-29T16:08:02.944549+00:00"
     },
     "Easter Bunny Nose 2026": {
       "supply": 27886.0,
@@ -987,12 +987,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/291837",
       "inStore": false,
       "bid": 32.0,
-      "ask": 49.0,
-      "dayBidChange": -0.2558139534883721,
+      "ask": 48.0,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.30434782608695654,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:16.199050+00:00"
+      "lastUpdated": "2026-12-29T16:08:05.781839+00:00"
     },
     "Easter Bunny Hat 2026": {
       "supply": 32202.0,
@@ -1001,12 +1001,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/392296",
       "inStore": false,
       "bid": 53.0,
-      "ask": 70.0,
+      "ask": 64.0,
       "dayBidChange": 0.019230769230769232,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.15873015873015872,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:19.109242+00:00"
+      "lastUpdated": "2026-12-29T16:08:08.603952+00:00"
     },
     "SWAG Chain": {
       "supply": 19346.0,
@@ -1015,12 +1015,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/470099",
       "inStore": false,
       "bid": 289.0,
-      "ask": 363.0,
+      "ask": 362.0,
       "dayBidChange": -0.006872852233676976,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.04304635761589404,
+      "weekBidChange": -0.0707395498392283,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:22.025094+00:00"
+      "lastUpdated": "2026-12-29T16:08:11.447344+00:00"
     },
     "Bag": {
       "supply": 18975.0,
@@ -1029,12 +1029,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/843901",
       "inStore": false,
       "bid": 72.0,
-      "ask": 105.0,
+      "ask": 104.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.02857142857142857,
+      "weekBidChange": 0.014084507042253521,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:25.047752+00:00"
+      "lastUpdated": "2026-12-29T16:08:14.307721+00:00"
     },
     "Mob Boss Waistcoat & Shirt": {
       "supply": 12666.0,
@@ -1046,9 +1046,9 @@
       "ask": 76.0,
       "dayBidChange": -0.10909090909090909,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.16666666666666666,
+      "weekBidChange": 0.0425531914893617,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:28.038947+00:00"
+      "lastUpdated": "2026-12-29T16:08:17.141369+00:00"
     },
     "Mob Boss Pinstripe Trousers": {
       "supply": 11942.0,
@@ -1062,7 +1062,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.7241379310344828,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:30.941839+00:00"
+      "lastUpdated": "2026-12-29T16:08:19.996757+00:00"
     },
     "Mob Boss Shoes": {
       "supply": 15037.0,
@@ -1071,12 +1071,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/127663",
       "inStore": false,
       "bid": 36.0,
-      "ask": 71.0,
-      "dayBidChange": 0.0,
+      "ask": 70.0,
+      "dayBidChange": -0.07692307692307693,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.058823529411764705,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:33.891430+00:00"
+      "lastUpdated": "2026-12-29T16:08:22.876752+00:00"
     },
     "Lucky Bastard Helmet": {
       "supply": 10667.0,
@@ -1088,9 +1088,9 @@
       "ask": 188.0,
       "dayBidChange": 0.0707070707070707,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.19101123595505617,
+      "weekBidChange": 0.10416666666666667,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:36.881358+00:00"
+      "lastUpdated": "2026-12-29T16:08:25.789457+00:00"
     },
     "Pirate Hook": {
       "supply": 14371.0,
@@ -1099,12 +1099,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/148624",
       "inStore": false,
       "bid": 55.0,
-      "ask": 112.0,
+      "ask": 110.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.4473684210526316,
+      "weekBidChange": 0.34146341463414637,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:39.845795+00:00"
+      "lastUpdated": "2026-12-29T16:08:28.633654+00:00"
     },
     "Crash Test Dummy": {
       "supply": 3168.0,
@@ -1113,12 +1113,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/496279",
       "inStore": false,
       "bid": 399.0,
-      "ask": 721.0,
+      "ask": 694.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.33277591973244147,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:42.753148+00:00"
+      "lastUpdated": "2026-12-29T16:08:31.467304+00:00"
     },
     "Cat Balaclava": {
       "supply": 5451.0,
@@ -1126,13 +1126,13 @@
       "storePrice": 250,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/756702",
       "inStore": false,
-      "bid": 193.0,
-      "ask": 350.0,
-      "dayBidChange": -0.02030456852791878,
+      "bid": 191.0,
+      "ask": 349.0,
+      "dayBidChange": -0.005208333333333333,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.05392156862745098,
+      "weekBidChange": -0.10747663551401869,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:45.685861+00:00"
+      "lastUpdated": "2026-12-29T16:08:34.364953+00:00"
     },
     "Leather Coat": {
       "supply": 5302.0,
@@ -1141,12 +1141,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/308289",
       "inStore": false,
       "bid": 222.0,
-      "ask": 350.0,
-      "dayBidChange": 0.01834862385321101,
+      "ask": 349.0,
+      "dayBidChange": 0.0136986301369863,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.03255813953488372,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:48.656083+00:00"
+      "lastUpdated": "2026-12-29T16:08:37.273441+00:00"
     },
     "Lumberjack Shirt": {
       "supply": 3722.0,
@@ -1154,13 +1154,13 @@
       "storePrice": 150,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/492940",
       "inStore": false,
-      "bid": 99.0,
+      "bid": 105.0,
       "ask": 130.0,
-      "dayBidChange": 0.0,
+      "dayBidChange": 0.06060606060606061,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.1391304347826087,
+      "weekBidChange": -0.08695652173913043,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:51.745601+00:00"
+      "lastUpdated": "2026-12-29T16:08:40.125637+00:00"
     },
     "Paper 3D Glasses": {
       "supply": 13233.0,
@@ -1174,7 +1174,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": -0.02,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:54.697990+00:00"
+      "lastUpdated": "2026-12-29T16:08:42.982938+00:00"
     },
     "Sneakers Gravity Led Blue": {
       "supply": 3624.0,
@@ -1188,7 +1188,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.017241379310344827,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:18:57.645977+00:00"
+      "lastUpdated": "2026-12-29T16:08:45.884170+00:00"
     },
     "Sneakers Gravity": {
       "supply": 3700.0,
@@ -1198,11 +1198,11 @@
       "inStore": false,
       "bid": 158.0,
       "ask": 224.0,
-      "dayBidChange": 0.01282051282051282,
+      "dayBidChange": -0.018633540372670808,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.1048951048951049,
+      "weekBidChange": 0.0896551724137931,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:00.672390+00:00"
+      "lastUpdated": "2026-12-29T16:08:48.763822+00:00"
     },
     "Fresh Mask": {
       "supply": 4208.0,
@@ -1216,7 +1216,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.08270676691729323,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:03.674131+00:00"
+      "lastUpdated": "2026-12-29T16:08:51.653754+00:00"
     },
     "Fanny Pack": {
       "supply": 3693.0,
@@ -1228,9 +1228,9 @@
       "ask": 123.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.09183673469387756,
+      "weekBidChange": -0.10101010101010101,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:06.787301+00:00"
+      "lastUpdated": "2026-12-29T16:08:54.485671+00:00"
     },
     "Balaclava Yellow Black": {
       "supply": 3200.0,
@@ -1240,11 +1240,11 @@
       "inStore": false,
       "bid": 121.0,
       "ask": 193.0,
-      "dayBidChange": -0.2754491017964072,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.19333333333333333,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:09.749376+00:00"
+      "lastUpdated": "2026-12-29T16:08:57.305727+00:00"
     },
     "Vacation Shirt": {
       "supply": 3421.0,
@@ -1253,12 +1253,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/756852",
       "inStore": false,
       "bid": 89.0,
-      "ask": 120.0,
+      "ask": 119.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:12.718774+00:00"
+      "lastUpdated": "2026-12-29T16:09:00.158802+00:00"
     },
     "Leather Coat (Brown)": {
       "supply": 3332.0,
@@ -1272,7 +1272,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:15.738597+00:00"
+      "lastUpdated": "2026-12-29T16:09:03.024810+00:00"
     },
     "The Hotdog Costume": {
       "supply": 1247.0,
@@ -1280,13 +1280,13 @@
       "storePrice": 5000,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/729969",
       "inStore": false,
-      "bid": 1599.0,
+      "bid": 1702.0,
       "ask": 2251.0,
-      "dayBidChange": 0.03495145631067961,
+      "dayBidChange": 0.0903267136450993,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.19486404833836857,
+      "weekBidChange": -0.14300100704934543,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:18.663974+00:00"
+      "lastUpdated": "2026-12-29T16:09:05.924141+00:00"
     },
     "Fluffy Slippers": {
       "supply": 8437.0,
@@ -1294,13 +1294,13 @@
       "storePrice": 50,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/140703",
       "inStore": false,
-      "bid": 50.0,
+      "bid": 51.0,
       "ask": 86.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.2857142857142857,
+      "weekBidChange": -0.2714285714285714,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:21.663163+00:00"
+      "lastUpdated": "2026-12-29T16:09:08.888792+00:00"
     },
     "Construction Glasses": {
       "supply": 3731.0,
@@ -1310,11 +1310,11 @@
       "inStore": false,
       "bid": 88.0,
       "ask": 135.0,
-      "dayBidChange": -0.38461538461538464,
+      "dayBidChange": -0.011235955056179775,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.40939597315436244,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:24.570918+00:00"
+      "lastUpdated": "2026-12-29T16:09:11.725976+00:00"
     },
     "Kimono Trousers": {
       "supply": 2764.0,
@@ -1323,12 +1323,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/732921",
       "inStore": false,
       "bid": 200.0,
-      "ask": 249.0,
+      "ask": 243.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.1111111111111111,
+      "weekBidChange": 0.12359550561797752,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:27.471814+00:00"
+      "lastUpdated": "2026-12-29T16:09:14.556712+00:00"
     },
     "Kimono": {
       "supply": 2290.0,
@@ -1338,11 +1338,11 @@
       "inStore": false,
       "bid": 247.0,
       "ask": 468.0,
-      "dayBidChange": 0.00816326530612245,
+      "dayBidChange": 0.0040650406504065045,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.2777777777777778,
+      "weekBidChange": -0.29428571428571426,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:30.379699+00:00"
+      "lastUpdated": "2026-12-29T16:09:17.425867+00:00"
     },
     "Cow Onesie": {
       "supply": 1614.0,
@@ -1351,12 +1351,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/826615",
       "inStore": false,
       "bid": 917.0,
-      "ask": 1318.0,
+      "ask": 1317.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.035751840168243953,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:33.354120+00:00"
+      "lastUpdated": "2026-12-29T16:09:20.251946+00:00"
     },
     "Googly Eye Glasses": {
       "supply": 2280.0,
@@ -1365,12 +1365,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/883973",
       "inStore": false,
       "bid": 131.0,
-      "ask": 360.0,
-      "dayBidChange": 0.007692307692307693,
+      "ask": 317.0,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.345,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:36.352414+00:00"
+      "lastUpdated": "2026-12-29T16:09:23.212780+00:00"
     },
     "The Hotdog Slippers": {
       "supply": 2424.0,
@@ -1380,11 +1380,11 @@
       "inStore": false,
       "bid": 177.0,
       "ask": 472.0,
-      "dayBidChange": 0.005681818181818182,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.4824561403508772,
+      "weekBidChange": -0.4884393063583815,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:39.318470+00:00"
+      "lastUpdated": "2026-12-29T16:09:26.051120+00:00"
     },
     "Blue Pleated Skirt": {
       "supply": 1316.0,
@@ -1393,12 +1393,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/414458",
       "inStore": false,
       "bid": 686.0,
-      "ask": 1107.0,
+      "ask": 1100.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:42.258372+00:00"
+      "lastUpdated": "2026-12-29T16:09:28.983874+00:00"
     },
     "Sailor Shirt": {
       "supply": 1190.0,
@@ -1407,12 +1407,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/506419",
       "inStore": false,
       "bid": 600.0,
-      "ask": 1047.0,
+      "ask": 1000.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.15163147792706333,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:45.205848+00:00"
+      "lastUpdated": "2026-12-29T16:09:31.810872+00:00"
     },
     "Academic Cap": {
       "supply": 1512.0,
@@ -1426,7 +1426,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:48.207979+00:00"
+      "lastUpdated": "2026-12-29T16:09:34.659774+00:00"
     },
     "Balloon Hat": {
       "supply": 1771.0,
@@ -1440,7 +1440,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.2784090909090909,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:51.187664+00:00"
+      "lastUpdated": "2026-12-29T16:09:37.518416+00:00"
     },
     "Work Suit": {
       "supply": 1121.0,
@@ -1449,12 +1449,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/243279",
       "inStore": false,
       "bid": 886.0,
-      "ask": 1299.0,
+      "ask": 1292.0,
       "dayBidChange": 0.0056753688989784334,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.008948545861297539,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:54.093919+00:00"
+      "lastUpdated": "2026-12-29T16:09:40.367033+00:00"
     },
     "Tear Drop Earrings (Citrine)": {
       "supply": 1432.0,
@@ -1463,12 +1463,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/279056",
       "inStore": false,
       "bid": 208.0,
-      "ask": 402.0,
-      "dayBidChange": 0.024630541871921183,
+      "ask": 397.0,
+      "dayBidChange": -0.004784688995215311,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.08333333333333333,
+      "weekBidChange": 0.07772020725388601,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:19:57.063816+00:00"
+      "lastUpdated": "2026-12-29T16:09:43.236141+00:00"
     },
     "Alien glasses": {
       "supply": 1419.0,
@@ -1476,13 +1476,13 @@
       "storePrice": 200,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/643686",
       "inStore": false,
-      "bid": 280.0,
-      "ask": 613.0,
-      "dayBidChange": 0.07692307692307693,
+      "bid": 283.0,
+      "ask": 587.0,
+      "dayBidChange": 0.08846153846153847,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.2670157068062827,
+      "weekBidChange": 0.09266409266409266,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:00.010343+00:00"
+      "lastUpdated": "2026-12-29T16:09:46.111342+00:00"
     },
     "Flower Crown": {
       "supply": 1204.0,
@@ -1491,12 +1491,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/374041",
       "inStore": false,
       "bid": 361.0,
-      "ask": 680.0,
+      "ask": 678.0,
       "dayBidChange": -0.005509641873278237,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.0975,
+      "weekBidChange": -0.19777777777777777,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:03.003595+00:00"
+      "lastUpdated": "2026-12-29T16:09:48.954905+00:00"
     },
     "Construction Ear Muffs": {
       "supply": 1272.0,
@@ -1506,11 +1506,11 @@
       "inStore": false,
       "bid": 363.0,
       "ask": 639.0,
-      "dayBidChange": -0.2546201232032854,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.2515463917525773,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:06.004983+00:00"
+      "lastUpdated": "2026-12-29T16:09:51.805865+00:00"
     },
     "Dino Cap": {
       "supply": 1161.0,
@@ -1518,13 +1518,13 @@
       "storePrice": 400,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/70402",
       "inStore": false,
-      "bid": 455.0,
+      "bid": 446.0,
       "ask": 628.0,
-      "dayBidChange": 0.0,
+      "dayBidChange": -0.01978021978021978,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.020179372197309416,
+      "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:08.946695+00:00"
+      "lastUpdated": "2026-12-29T16:09:54.697127+00:00"
     },
     "Spoiled White Tank Top": {
       "supply": 1176.0,
@@ -1532,13 +1532,13 @@
       "storePrice": 200,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/602895",
       "inStore": false,
-      "bid": 420.0,
+      "bid": 421.0,
       "ask": 1214.0,
-      "dayBidChange": 0.002386634844868735,
+      "dayBidChange": 0.002380952380952381,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.021897810218978103,
+      "weekBidChange": 0.01201923076923077,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:11.898465+00:00"
+      "lastUpdated": "2026-12-29T16:09:57.507684+00:00"
     },
     "Fisherman Raincoat": {
       "supply": 1035.0,
@@ -1550,9 +1550,9 @@
       "ask": 1000.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.10065645514223195,
+      "weekBidChange": 0.006,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:14.873226+00:00"
+      "lastUpdated": "2026-12-29T16:10:00.372151+00:00"
     },
     "Checkered Commuters": {
       "supply": 1046.0,
@@ -1566,7 +1566,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:17.793172+00:00"
+      "lastUpdated": "2026-12-29T16:10:03.218060+00:00"
     },
     "Captive Clicker Ring Silver": {
       "supply": 1811.0,
@@ -1574,13 +1574,13 @@
       "storePrice": 75,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/720385",
       "inStore": false,
-      "bid": 164.0,
+      "bid": 165.0,
       "ask": 398.0,
-      "dayBidChange": -0.006060606060606061,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.012345679012345678,
+      "weekBidChange": 0.018518518518518517,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:20.737750+00:00"
+      "lastUpdated": "2026-12-29T16:10:06.117383+00:00"
     },
     "Black Teashade Sunglasses": {
       "supply": 1090.0,
@@ -1589,12 +1589,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/933231",
       "inStore": false,
       "bid": 605.0,
-      "ask": 993.0,
+      "ask": 1024.0,
       "dayBidChange": 0.008333333333333333,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.21,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:23.645812+00:00"
+      "lastUpdated": "2026-12-29T16:10:08.995016+00:00"
     },
     "Referee Shirt": {
       "supply": 1115.0,
@@ -1608,7 +1608,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.6682577565632458,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:26.577701+00:00"
+      "lastUpdated": "2026-12-29T16:10:11.837784+00:00"
     },
     "Punk Shorts": {
       "supply": 872.0,
@@ -1616,13 +1616,13 @@
       "storePrice": 500,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/299908",
       "inStore": false,
-      "bid": 1300.0,
-      "ask": 1813.0,
-      "dayBidChange": 0.02766798418972332,
+      "bid": 767.0,
+      "ask": 1814.0,
+      "dayBidChange": -0.39367588932806324,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.035856573705179286,
+      "weekBidChange": -0.3888446215139442,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:29.518775+00:00"
+      "lastUpdated": "2026-12-29T16:10:14.665161+00:00"
     },
     "Miner Helmet": {
       "supply": 1160.0,
@@ -1631,12 +1631,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/621708",
       "inStore": false,
       "bid": 581.0,
-      "ask": 979.0,
+      "ask": 960.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.01929824561403509,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:32.432484+00:00"
+      "lastUpdated": "2026-12-29T16:10:17.596273+00:00"
     },
     "Dino Watch": {
       "supply": 1378.0,
@@ -1644,13 +1644,13 @@
       "storePrice": 250,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/11434",
       "inStore": false,
-      "bid": 284.0,
+      "bid": 285.0,
       "ask": 676.0,
-      "dayBidChange": -0.3983050847457627,
+      "dayBidChange": -0.3961864406779661,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.5103448275862069,
+      "weekBidChange": -0.5086206896551724,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:35.458850+00:00"
+      "lastUpdated": "2026-12-29T16:10:20.434607+00:00"
     },
     "Swimming Trunks": {
       "supply": 1422.0,
@@ -1664,7 +1664,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": -0.004761904761904762,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:38.413299+00:00"
+      "lastUpdated": "2026-12-29T16:10:23.272866+00:00"
     },
     "Barbarian Helmet": {
       "supply": 957.0,
@@ -1678,7 +1678,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.007462686567164179,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:41.392040+00:00"
+      "lastUpdated": "2026-12-29T16:10:26.120099+00:00"
     },
     "Dino Backpack": {
       "supply": 839.0,
@@ -1692,7 +1692,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": -0.0875,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:44.328559+00:00"
+      "lastUpdated": "2026-12-29T16:10:29.001625+00:00"
     },
     "Frog Nappy": {
       "supply": 976.0,
@@ -1701,12 +1701,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/722409",
       "inStore": false,
       "bid": 768.0,
-      "ask": 1452.0,
+      "ask": 1450.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.08169014084507042,
+      "weekBidChange": 0.06963788300835655,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:47.243905+00:00"
+      "lastUpdated": "2026-12-29T16:10:32.055373+00:00"
     },
     "Tie (Green)": {
       "supply": 1010.0,
@@ -1720,7 +1720,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.012145748987854251,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:50.187415+00:00"
+      "lastUpdated": "2026-12-29T16:10:34.893958+00:00"
     },
     "Tie (Red)": {
       "supply": 1044.0,
@@ -1732,9 +1732,9 @@
       "ask": 511.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.016339869281045753,
+      "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:53.092422+00:00"
+      "lastUpdated": "2026-12-29T16:10:37.793947+00:00"
     },
     "Tie (Black)": {
       "supply": 1079.0,
@@ -1748,7 +1748,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0026595744680851063,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:56.020541+00:00"
+      "lastUpdated": "2026-12-29T16:10:40.743378+00:00"
     },
     "Tie-Dye Jumper (Purple)": {
       "supply": 601.0,
@@ -1756,13 +1756,13 @@
       "storePrice": 550,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/465615",
       "inStore": false,
-      "bid": 1017.0,
+      "bid": 1040.0,
       "ask": 3201.0,
-      "dayBidChange": -0.0029411764705882353,
+      "dayBidChange": 0.0196078431372549,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.07963800904977375,
+      "weekBidChange": -0.059674502712477394,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:20:59.065077+00:00"
+      "lastUpdated": "2026-12-29T16:10:43.573477+00:00"
     },
     "Shinguards Gloves Black": {
       "supply": 767.0,
@@ -1776,7 +1776,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.15598885793871867,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:02.044028+00:00"
+      "lastUpdated": "2026-12-29T16:10:46.416531+00:00"
     },
     "Tennis Visor": {
       "supply": 1057.0,
@@ -1784,13 +1784,13 @@
       "storePrice": 300,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/685737",
       "inStore": false,
-      "bid": 521.0,
+      "bid": 497.0,
       "ask": 893.0,
-      "dayBidChange": -0.0019157088122605363,
+      "dayBidChange": -0.04789272030651341,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.017578125,
+      "weekBidChange": -0.029296875,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:04.999652+00:00"
+      "lastUpdated": "2026-12-29T16:10:49.250189+00:00"
     },
     "Cardboard Tuxedo Costume": {
       "supply": 699.0,
@@ -1799,12 +1799,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/182439",
       "inStore": false,
       "bid": 1100.0,
-      "ask": 1730.0,
+      "ask": 1731.0,
       "dayBidChange": 0.047619047619047616,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.06075216972034716,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:07.912972+00:00"
+      "lastUpdated": "2026-12-29T16:10:52.105561+00:00"
     },
     "Gym Socks Grey": {
       "supply": 454.0,
@@ -1818,7 +1818,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.025396825396825397,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:10.834660+00:00"
+      "lastUpdated": "2026-12-29T16:10:55.017740+00:00"
     },
     "Spa Slippers": {
       "supply": 532.0,
@@ -1832,7 +1832,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.28865979381443296,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:13.756668+00:00"
+      "lastUpdated": "2026-12-29T16:10:57.909292+00:00"
     },
     "Head Towel": {
       "supply": 516.0,
@@ -1840,13 +1840,13 @@
       "storePrice": 300,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/212166",
       "inStore": false,
-      "bid": 668.0,
+      "bid": 664.0,
       "ask": 1210.0,
-      "dayBidChange": -0.0029850746268656717,
+      "dayBidChange": -0.008955223880597015,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.15869017632241814,
+      "weekBidChange": -0.163727959697733,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:16.677903+00:00"
+      "lastUpdated": "2026-12-29T16:11:00.760799+00:00"
     },
     "Bathrobe (White)": {
       "supply": 878.0,
@@ -1860,7 +1860,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.11202635914332784,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:19.681942+00:00"
+      "lastUpdated": "2026-12-29T16:11:03.625042+00:00"
     },
     "Cardboard Robot Costume": {
       "supply": 672.0,
@@ -1874,7 +1874,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.00176444640494045,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:22.571244+00:00"
+      "lastUpdated": "2026-12-29T16:11:06.587108+00:00"
     },
     "Mob Boss Fedora": {
       "supply": 536.0,
@@ -1883,12 +1883,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/209972",
       "inStore": false,
       "bid": 1906.0,
-      "ask": 2464.0,
+      "ask": 1916.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.007399577167019027,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:25.598174+00:00"
+      "lastUpdated": "2026-12-29T16:11:09.402968+00:00"
     },
     "Protective Bucket": {
       "supply": 590.0,
@@ -1897,12 +1897,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/36008",
       "inStore": false,
       "bid": 1557.0,
-      "ask": 4499.0,
+      "ask": 4500.0,
       "dayBidChange": -0.005111821086261981,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0019305019305019305,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:28.510565+00:00"
+      "lastUpdated": "2026-12-29T16:11:12.294533+00:00"
     },
     "Mary Jane Shoes": {
       "supply": 692.0,
@@ -1911,12 +1911,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/994667",
       "inStore": false,
       "bid": 3500.0,
-      "ask": 7147.0,
+      "ask": 7148.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.05772136597159263,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:31.406330+00:00"
+      "lastUpdated": "2026-12-29T16:11:15.128581+00:00"
     },
     "The Quacker Cap": {
       "supply": 831.0,
@@ -1924,13 +1924,13 @@
       "storePrice": 400,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/530509",
       "inStore": false,
-      "bid": 578.0,
+      "bid": 576.0,
       "ask": 854.0,
-      "dayBidChange": 0.0017331022530329288,
+      "dayBidChange": -0.0017331022530329288,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.2729559748427673,
+      "weekBidChange": -0.27547169811320754,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:34.410737+00:00"
+      "lastUpdated": "2026-12-29T16:11:18.009322+00:00"
     },
     "Luchador": {
       "supply": 761.0,
@@ -1939,12 +1939,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/63305",
       "inStore": false,
       "bid": 721.0,
-      "ask": 1162.0,
+      "ask": 1023.0,
       "dayBidChange": -0.005517241379310344,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.10923076923076923,
+      "weekBidChange": 0.10413476263399694,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:37.317413+00:00"
+      "lastUpdated": "2026-12-29T16:11:20.837974+00:00"
     },
     "Number Cruncher Wristwatch": {
       "supply": 846.0,
@@ -1958,7 +1958,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.010471204188481676,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:40.234458+00:00"
+      "lastUpdated": "2026-12-29T16:11:23.678794+00:00"
     },
     "Pirate Hat": {
       "supply": 514.0,
@@ -1966,13 +1966,13 @@
       "storePrice": 750,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/669244",
       "inStore": false,
-      "bid": 819.0,
-      "ask": 3754.0,
-      "dayBidChange": -0.004860267314702308,
+      "bid": 845.0,
+      "ask": 3636.0,
+      "dayBidChange": 0.026731470230862697,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.3175,
+      "weekBidChange": -0.43666666666666665,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:43.061828+00:00"
+      "lastUpdated": "2026-12-29T16:11:26.501927+00:00"
     },
     "Fried Onion Earrings": {
       "supply": 442.0,
@@ -1984,9 +1984,9 @@
       "ask": 639.0,
       "dayBidChange": -0.006097560975609756,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.3518886679920477,
+      "weekBidChange": -0.2488479262672811,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:45.898232+00:00"
+      "lastUpdated": "2026-12-29T16:11:29.330780+00:00"
     },
     "Donut Backpack": {
       "supply": 346.0,
@@ -1995,12 +1995,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/756252",
       "inStore": false,
       "bid": 3093.0,
-      "ask": 7040.0,
+      "ask": 6960.0,
       "dayBidChange": -0.0029013539651837525,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.022748815165876776,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:48.722419+00:00"
+      "lastUpdated": "2026-12-29T16:11:32.159238+00:00"
     },
     "Plunger Hat": {
       "supply": 372.0,
@@ -2010,11 +2010,11 @@
       "inStore": false,
       "bid": 3252.0,
       "ask": 6188.0,
-      "dayBidChange": 0.00030759766225776686,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.07218259629101284,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:51.551131+00:00"
+      "lastUpdated": "2026-12-29T16:11:35.018823+00:00"
     },
     "Golf Backpack": {
       "supply": 437.0,
@@ -2022,13 +2022,13 @@
       "storePrice": 850,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/719352",
       "inStore": false,
-      "bid": 4600.0,
-      "ask": 6361.0,
-      "dayBidChange": 0.0,
+      "bid": 2922.0,
+      "ask": 12400.0,
+      "dayBidChange": -0.36478260869565216,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.022222222222222223,
+      "weekBidChange": -0.3506666666666667,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:54.382483+00:00"
+      "lastUpdated": "2026-12-29T16:11:37.856719+00:00"
     },
     "Pink Top": {
       "supply": 367.0,
@@ -2038,11 +2038,11 @@
       "inStore": false,
       "bid": 2999.0,
       "ask": 10497.0,
-      "dayBidChange": 0.0,
+      "dayBidChange": -0.0006664445184938354,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.322310405643739,
+      "weekBidChange": 0.18772277227722772,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:21:57.207620+00:00"
+      "lastUpdated": "2026-12-29T16:11:40.739323+00:00"
     },
     "Hockey Helmet": {
       "supply": 346.0,
@@ -2051,12 +2051,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/143243",
       "inStore": false,
       "bid": 2999.0,
-      "ask": 6540.0,
+      "ask": 6474.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.19425040300913488,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:00.084336+00:00"
+      "lastUpdated": "2026-12-29T16:11:43.592536+00:00"
     },
     "Jester Hat": {
       "supply": 833.0,
@@ -2070,7 +2070,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.08416666666666667,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:03.039802+00:00"
+      "lastUpdated": "2026-12-29T16:11:46.457430+00:00"
     },
     "Pink Skirt": {
       "supply": 655.0,
@@ -2084,7 +2084,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": -0.22412025965152033,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:06.023982+00:00"
+      "lastUpdated": "2026-12-29T16:11:49.293643+00:00"
     },
     "Leopard Paw Gloves": {
       "supply": 440.0,
@@ -2094,11 +2094,11 @@
       "inStore": false,
       "bid": 1070.0,
       "ask": 2999.0,
-      "dayBidChange": 0.0028116213683223993,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.28619079386257507,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:08.944726+00:00"
+      "lastUpdated": "2026-12-29T16:11:52.137168+00:00"
     },
     "Con Badge": {
       "supply": 983.0,
@@ -2106,13 +2106,13 @@
       "storePrice": 350,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/603709",
       "inStore": false,
-      "bid": 1279.0,
+      "bid": 1386.0,
       "ask": 3267.0,
-      "dayBidChange": -0.003117692907248636,
+      "dayBidChange": 0.08028059236165237,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.19198508853681268,
+      "weekBidChange": 0.08028059236165237,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:11.840960+00:00"
+      "lastUpdated": "2026-12-29T16:11:54.976396+00:00"
     },
     "Bear Hat": {
       "supply": 612.0,
@@ -2121,12 +2121,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/932299",
       "inStore": false,
       "bid": 765.0,
-      "ask": 1210.0,
-      "dayBidChange": -0.2955801104972376,
+      "ask": 1594.0,
+      "dayBidChange": -0.0013054830287206266,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.3070652173913043,
+      "weekBidChange": -0.30831826401446655,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:14.773633+00:00"
+      "lastUpdated": "2026-12-29T16:11:57.806564+00:00"
     },
     "Mr. Banana Suit": {
       "supply": 774.0,
@@ -2140,7 +2140,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.002014098690835851,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:17.687881+00:00"
+      "lastUpdated": "2026-12-29T16:12:00.673871+00:00"
     },
     "Pearl Earrings (Gold)": {
       "supply": 768.0,
@@ -2154,7 +2154,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 1.385185185185185,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:20.618242+00:00"
+      "lastUpdated": "2026-12-29T16:12:03.537836+00:00"
     },
     "Tropical Glasses": {
       "supply": 614.0,
@@ -2163,12 +2163,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/725792",
       "inStore": false,
       "bid": 450.0,
-      "ask": 1766.0,
-      "dayBidChange": -0.08906882591093117,
+      "ask": 1023.0,
+      "dayBidChange": 0.0022271714922048997,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.256198347107438,
+      "weekBidChange": -0.08163265306122448,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:23.561879+00:00"
+      "lastUpdated": "2026-12-29T16:12:06.382558+00:00"
     },
     "Travel Pillow": {
       "supply": 1022.0,
@@ -2180,9 +2180,9 @@
       "ask": 3094.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.038181818181818185,
+      "weekBidChange": 0.0334841628959276,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:26.901834+00:00"
+      "lastUpdated": "2026-12-29T16:12:09.224124+00:00"
     },
     "Katana": {
       "supply": 846.0,
@@ -2190,13 +2190,13 @@
       "storePrice": 400,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/989389",
       "inStore": false,
-      "bid": 2100.0,
-      "ask": 3158.0,
-      "dayBidChange": 0.3962765957446808,
+      "bid": 1504.0,
+      "ask": 2100.0,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.5086206896551724,
+      "weekBidChange": 0.07890961262553801,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:29.957966+00:00"
+      "lastUpdated": "2026-12-29T16:12:12.055089+00:00"
     },
     "SkinnyJeans": {
       "supply": 382.0,
@@ -2210,7 +2210,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.1937984496124031,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:32.945927+00:00"
+      "lastUpdated": "2026-12-29T16:12:14.921323+00:00"
     },
     "Brain Earrings": {
       "supply": 553.0,
@@ -2218,13 +2218,13 @@
       "storePrice": 250,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/960687",
       "inStore": false,
-      "bid": 337.0,
-      "ask": 833.0,
-      "dayBidChange": 0.021212121212121213,
+      "bid": 386.0,
+      "ask": 576.0,
+      "dayBidChange": 0.1661631419939577,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.05642633228840126,
+      "weekBidChange": 0.21003134796238246,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:35.980326+00:00"
+      "lastUpdated": "2026-12-29T16:12:17.817093+00:00"
     },
     "Coffin Backpack": {
       "supply": 572.0,
@@ -2232,13 +2232,13 @@
       "storePrice": 550,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/735079",
       "inStore": false,
-      "bid": 736.0,
-      "ask": 1477.0,
-      "dayBidChange": 0.004092769440654843,
+      "bid": 733.0,
+      "ask": 893.0,
+      "dayBidChange": -0.004076086956521739,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.2396694214876033,
+      "weekBidChange": -0.2427685950413223,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:38.879307+00:00"
+      "lastUpdated": "2026-12-29T16:12:20.746929+00:00"
     },
     "Inflatable Dino Costume": {
       "supply": 816.0,
@@ -2247,12 +2247,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/325708",
       "inStore": false,
       "bid": 1134.0,
-      "ask": 1591.0,
+      "ask": 1213.0,
       "dayBidChange": 0.00088261253309797,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.05342237061769616,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:41.951294+00:00"
+      "lastUpdated": "2026-12-29T16:12:23.654137+00:00"
     },
     "Smile": {
       "supply": 1945.0,
@@ -2260,13 +2260,13 @@
       "storePrice": 500,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/780377",
       "inStore": false,
-      "bid": 318.0,
-      "ask": 721.0,
-      "dayBidChange": 0.08532423208191127,
+      "bid": 327.0,
+      "ask": 717.0,
+      "dayBidChange": 0.015527950310559006,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.6426966292134831,
+      "weekBidChange": -0.6321709786276716,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:44.930085+00:00"
+      "lastUpdated": "2026-12-29T16:12:26.567001+00:00"
     },
     "Zombie Head": {
       "supply": 719.0,
@@ -2275,12 +2275,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/759511",
       "inStore": false,
       "bid": 520.0,
-      "ask": 795.0,
+      "ask": 576.0,
       "dayBidChange": 0.003861003861003861,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.11564625850340136,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:48.020010+00:00"
+      "lastUpdated": "2026-12-29T16:12:29.404417+00:00"
     },
     "Rooster Mask": {
       "supply": 1082.0,
@@ -2289,12 +2289,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/383350",
       "inStore": false,
       "bid": 487.0,
-      "ask": 664.0,
-      "dayBidChange": -0.02208835341365462,
+      "ask": 569.0,
+      "dayBidChange": 0.006198347107438017,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.26656626506024095,
+      "weekBidChange": -0.03944773175542406,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:50.993949+00:00"
+      "lastUpdated": "2026-12-29T16:12:32.281720+00:00"
     },
     "Barbed Wire Bandages": {
       "supply": 500.0,
@@ -2303,12 +2303,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/777340",
       "inStore": false,
       "bid": 791.0,
-      "ask": 1331.0,
+      "ask": 1023.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0012658227848101266,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:53.983429+00:00"
+      "lastUpdated": "2026-12-29T16:12:35.120192+00:00"
     },
     "Zombie Hat": {
       "supply": 636.0,
@@ -2317,12 +2317,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/329382",
       "inStore": false,
       "bid": 526.0,
-      "ask": 818.0,
+      "ask": 576.0,
       "dayBidChange": -0.005671077504725898,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.16108452950558214,
+      "weekBidChange": 0.2036613272311213,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:22:57.057224+00:00"
+      "lastUpdated": "2026-12-29T16:12:37.989318+00:00"
     },
     "Eye Glasses": {
       "supply": 608.0,
@@ -2330,13 +2330,13 @@
       "storePrice": 350,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/426282",
       "inStore": false,
-      "bid": 380.0,
-      "ask": 867.0,
-      "dayBidChange": -0.3548387096774194,
+      "bid": 381.0,
+      "ask": 512.0,
+      "dayBidChange": -0.3531409168081494,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.4563662374821173,
+      "weekBidChange": -0.3639398998330551,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:00.063620+00:00"
+      "lastUpdated": "2026-12-29T16:12:40.983710+00:00"
     },
     "Halloween 2026 Bucket Hat": {
       "supply": 684.0,
@@ -2344,13 +2344,13 @@
       "storePrice": 450,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/940088",
       "inStore": false,
-      "bid": 1000.0,
+      "bid": 581.0,
       "ask": 1403.0,
-      "dayBidChange": 0.0,
+      "dayBidChange": -0.419,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.0,
+      "weekBidChange": -0.419,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:03.094313+00:00"
+      "lastUpdated": "2026-12-29T16:12:43.871891+00:00"
     },
     "Halloween 2026 Onesie": {
       "supply": 790.0,
@@ -2358,13 +2358,13 @@
       "storePrice": 800,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/583052",
       "inStore": false,
-      "bid": 1151.0,
-      "ask": 2242.0,
-      "dayBidChange": -0.1467753891771683,
+      "bid": 1157.0,
+      "ask": 1407.0,
+      "dayBidChange": 0.005212858384013901,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.0008695652173913044,
+      "weekBidChange": 0.005212858384013901,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:05.997392+00:00"
+      "lastUpdated": "2026-12-29T16:12:46.785329+00:00"
     },
     "Halloween 2026 Slippers": {
       "supply": 687.0,
@@ -2373,12 +2373,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/364183",
       "inStore": false,
       "bid": 542.0,
-      "ask": 1340.0,
+      "ask": 1335.0,
       "dayBidChange": -0.32418952618453867,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.4004424778761062,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:08.894889+00:00"
+      "lastUpdated": "2026-12-29T16:12:49.713767+00:00"
     },
     "Bloody Tooth Earrings": {
       "supply": 508.0,
@@ -2386,13 +2386,13 @@
       "storePrice": 250,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/132361",
       "inStore": false,
-      "bid": 549.0,
-      "ask": 845.0,
-      "dayBidChange": 0.7210031347962382,
+      "bid": 519.0,
+      "ask": 840.0,
+      "dayBidChange": 0.015655577299412915,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.1527777777777778,
+      "weekBidChange": -0.19907407407407407,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:11.767233+00:00"
+      "lastUpdated": "2026-12-29T16:12:52.543820+00:00"
     },
     "Anti-Bite Mask (Green)": {
       "supply": 563.0,
@@ -2400,13 +2400,13 @@
       "storePrice": 450,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/969739",
       "inStore": false,
-      "bid": 534.0,
-      "ask": 888.0,
-      "dayBidChange": -0.001869158878504673,
+      "bid": 472.0,
+      "ask": 534.0,
+      "dayBidChange": -0.11775700934579439,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.0582010582010582,
+      "weekBidChange": -0.1675485008818342,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:14.663407+00:00"
+      "lastUpdated": "2026-12-29T16:12:55.458800+00:00"
     },
     "Crazy Dino Head": {
       "supply": 516.0,
@@ -2414,13 +2414,13 @@
       "storePrice": 550,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/7433",
       "inStore": false,
-      "bid": 276.0,
-      "ask": 1331.0,
-      "dayBidChange": 0.01098901098901099,
+      "bid": 474.0,
+      "ask": 1175.0,
+      "dayBidChange": 0.717391304347826,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.7341040462427746,
+      "weekBidChange": -0.5433526011560693,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:17.520137+00:00"
+      "lastUpdated": "2026-12-29T16:12:58.356842+00:00"
     },
     "Voodoo Mask": {
       "supply": 836.0,
@@ -2429,12 +2429,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/16161",
       "inStore": false,
       "bid": 522.0,
-      "ask": 922.0,
+      "ask": 638.0,
       "dayBidChange": -0.003816793893129771,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.3475,
+      "weekBidChange": -0.2208955223880597,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:20.366027+00:00"
+      "lastUpdated": "2026-12-29T16:13:01.233139+00:00"
     },
     "Cardboard Jetpack": {
       "supply": 817.0,
@@ -2442,13 +2442,13 @@
       "storePrice": 750,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/845949",
       "inStore": false,
-      "bid": 1069.0,
-      "ask": 2545.0,
-      "dayBidChange": -0.39399092970521543,
+      "bid": 1107.0,
+      "ask": 1789.0,
+      "dayBidChange": -0.3710227272727273,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.377039627039627,
+      "weekBidChange": -0.3548951048951049,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:23.210103+00:00"
+      "lastUpdated": "2026-12-29T16:13:04.115185+00:00"
     },
     "Alien Hands": {
       "supply": 515.0,
@@ -2456,13 +2456,13 @@
       "storePrice": 500,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/97578",
       "inStore": false,
-      "bid": 745.0,
-      "ask": 1140.0,
-      "dayBidChange": -0.004010695187165776,
+      "bid": 663.0,
+      "ask": 745.0,
+      "dayBidChange": -0.11363636363636363,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.004010695187165776,
+      "weekBidChange": -0.11363636363636363,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:26.070310+00:00"
+      "lastUpdated": "2026-12-29T16:13:06.989685+00:00"
     },
     "Bone Hands": {
       "supply": 1330.0,
@@ -2470,13 +2470,13 @@
       "storePrice": 500,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/199202",
       "inStore": false,
-      "bid": 638.0,
-      "ask": 1090.0,
-      "dayBidChange": -0.010852713178294573,
+      "bid": 503.0,
+      "ask": 639.0,
+      "dayBidChange": -0.21283255086071987,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.33402922755741127,
+      "weekBidChange": -0.47713097713097713,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:29.075326+00:00"
+      "lastUpdated": "2026-12-29T16:13:09.832615+00:00"
     },
     "Bracelet Halloween": {
       "supply": 458.0,
@@ -2484,13 +2484,13 @@
       "storePrice": 350,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/290798",
       "inStore": false,
-      "bid": 579.0,
-      "ask": 950.0,
-      "dayBidChange": 0.0,
+      "bid": 452.0,
+      "ask": 579.0,
+      "dayBidChange": -0.21934369602763384,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.03208556149732621,
+      "weekBidChange": -0.19429590017825313,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:32.024834+00:00"
+      "lastUpdated": "2026-12-29T16:13:12.720280+00:00"
     },
     "Witch's Hat": {
       "supply": 677.0,
@@ -2498,13 +2498,13 @@
       "storePrice": 450,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/967742",
       "inStore": false,
-      "bid": 278.0,
+      "bid": 279.0,
       "ask": 692.0,
-      "dayBidChange": -0.35046728971962615,
+      "dayBidChange": -0.34965034965034963,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.42915811088295686,
+      "weekBidChange": -0.44532803180914515,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:34.938390+00:00"
+      "lastUpdated": "2026-12-29T16:13:15.583796+00:00"
     },
     "Retro Bum Bag": {
       "supply": 770.0,
@@ -2518,7 +2518,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": -0.14461538461538462,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:37.901876+00:00"
+      "lastUpdated": "2026-12-29T16:13:18.533183+00:00"
     },
     "Harvest Knit Scarf": {
       "supply": 615.0,
@@ -2527,12 +2527,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/407028",
       "inStore": false,
       "bid": 383.0,
-      "ask": 668.0,
+      "ask": 659.0,
       "dayBidChange": -0.005194805194805195,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.0521978021978022,
+      "weekBidChange": 0.021333333333333333,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:40.801886+00:00"
+      "lastUpdated": "2026-12-29T16:13:21.400750+00:00"
     },
     "Office Glasses": {
       "supply": 491.0,
@@ -2542,11 +2542,11 @@
       "inStore": false,
       "bid": 533.0,
       "ask": 902.0,
-      "dayBidChange": 0.013307984790874524,
+      "dayBidChange": 0.007561436672967864,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.041015625,
+      "weekBidChange": -0.2374821173104435,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:43.735415+00:00"
+      "lastUpdated": "2026-12-29T16:13:24.289818+00:00"
     },
     "Dark Derby Shoes": {
       "supply": 498.0,
@@ -2554,13 +2554,13 @@
       "storePrice": 250,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/883847",
       "inStore": false,
-      "bid": 503.0,
-      "ask": 887.0,
-      "dayBidChange": -0.011787819253438114,
+      "bid": 450.0,
+      "ask": 888.0,
+      "dayBidChange": -0.10536779324055666,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.17249417249417248,
+      "weekBidChange": 0.04895104895104895,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:46.670877+00:00"
+      "lastUpdated": "2026-12-29T16:13:27.157856+00:00"
     },
     "Leather Top": {
       "supply": 500.0,
@@ -2569,12 +2569,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/863266",
       "inStore": false,
       "bid": 503.0,
-      "ask": 1063.0,
+      "ask": 747.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.003992015968063872,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:49.665904+00:00"
+      "lastUpdated": "2026-12-29T16:13:30.023076+00:00"
     },
     "Racer Pants": {
       "supply": 576.0,
@@ -2582,13 +2582,13 @@
       "storePrice": 400,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/930426",
       "inStore": false,
-      "bid": 271.0,
+      "bid": 306.0,
       "ask": 479.0,
-      "dayBidChange": -0.10855263157894737,
+      "dayBidChange": 0.003278688524590164,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.4354166666666667,
+      "weekBidChange": 0.009900990099009901,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:52.689457+00:00"
+      "lastUpdated": "2026-12-29T16:13:32.905723+00:00"
     },
     "Racer Hoodie": {
       "supply": 622.0,
@@ -2596,13 +2596,13 @@
       "storePrice": 400,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/596388",
       "inStore": false,
-      "bid": 293.0,
+      "bid": 292.0,
       "ask": 512.0,
-      "dayBidChange": -0.32018561484918795,
+      "dayBidChange": 0.4106280193236715,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.048701298701298704,
+      "weekBidChange": -0.05194805194805195,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:55.785788+00:00"
+      "lastUpdated": "2026-12-29T16:13:35.752563+00:00"
     },
     "Baseball Cap (Red Fire)": {
       "supply": 916.0,
@@ -2610,13 +2610,13 @@
       "storePrice": 250,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/456839",
       "inStore": false,
-      "bid": 508.0,
-      "ask": 704.0,
-      "dayBidChange": -0.00392156862745098,
+      "bid": 465.0,
+      "ask": 629.0,
+      "dayBidChange": -0.08823529411764706,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.01195219123505976,
+      "weekBidChange": -0.07370517928286853,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:23:58.708780+00:00"
+      "lastUpdated": "2026-12-29T16:13:38.589716+00:00"
     },
     "Gobbler Slippers": {
       "supply": 635.0,
@@ -2625,12 +2625,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/425592",
       "inStore": false,
       "bid": 193.0,
-      "ask": 349.0,
+      "ask": 347.0,
       "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.4169184290030212,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:24:01.807185+00:00"
+      "lastUpdated": "2026-12-29T16:13:41.486694+00:00"
     },
     "Hand Turkey Headband": {
       "supply": 1488.0,
@@ -2640,11 +2640,11 @@
       "inStore": false,
       "bid": 85.0,
       "ask": 223.0,
-      "dayBidChange": -0.2608695652173913,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.45161290322580644,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:24:04.843022+00:00"
+      "lastUpdated": "2026-12-29T16:13:44.398656+00:00"
     },
     "Monkey Mask": {
       "supply": 1388.0,
@@ -2652,13 +2652,13 @@
       "storePrice": 550,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/32773",
       "inStore": false,
-      "bid": 411.0,
-      "ask": 695.0,
-      "dayBidChange": 0.0,
+      "bid": 410.0,
+      "ask": 669.0,
+      "dayBidChange": -0.0024330900243309003,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.27385159010600707,
+      "weekBidChange": -0.27943760984182775,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:24:07.762706+00:00"
+      "lastUpdated": "2026-12-29T16:13:47.237033+00:00"
     },
     "Rabbit Facemask": {
       "supply": 945.0,
@@ -2668,11 +2668,11 @@
       "inStore": false,
       "bid": 460.0,
       "ask": 635.0,
-      "dayBidChange": -0.05930470347648262,
+      "dayBidChange": -0.0021691973969631237,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.18294849023090587,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:24:10.699793+00:00"
+      "lastUpdated": "2026-12-29T16:13:50.085649+00:00"
     },
     "Hyena Facemask": {
       "supply": 844.0,
@@ -2681,12 +2681,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/189564",
       "inStore": false,
       "bid": 547.0,
-      "ask": 1001.0,
+      "ask": 996.0,
       "dayBidChange": 0.0018315018315018315,
       "daySupplyChange": 0.0,
       "weekBidChange": 0.012962962962962963,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:24:13.610810+00:00"
+      "lastUpdated": "2026-12-29T16:13:52.909760+00:00"
     },
     "Walrus Mustage": {
       "supply": 837.0,
@@ -2696,11 +2696,11 @@
       "inStore": false,
       "bid": 105.0,
       "ask": 371.0,
-      "dayBidChange": 0.009615384615384616,
+      "dayBidChange": 0.0,
       "daySupplyChange": 0.0,
-      "weekBidChange": -0.7375,
+      "weekBidChange": -0.6366782006920415,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:24:16.593723+00:00"
+      "lastUpdated": "2026-12-29T16:13:55.751744+00:00"
     },
     "White Working Gloves": {
       "supply": 845.0,
@@ -2714,7 +2714,7 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.023809523809523808,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:24:19.531430+00:00"
+      "lastUpdated": "2026-12-29T16:13:58.613096+00:00"
     },
     "Sneakers Cream Runner": {
       "supply": 657.0,
@@ -2722,13 +2722,13 @@
       "storePrice": 300,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/436714",
       "inStore": false,
-      "bid": 420.0,
+      "bid": 361.0,
       "ask": 549.0,
-      "dayBidChange": 0.0,
+      "dayBidChange": -0.14047619047619048,
       "daySupplyChange": 0.0,
-      "weekBidChange": 0.05,
+      "weekBidChange": -0.0975,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:24:22.428790+00:00"
+      "lastUpdated": "2026-12-29T16:14:01.450768+00:00"
     },
     "Cowboy Pants": {
       "supply": 679.0,
@@ -2737,12 +2737,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/969018",
       "inStore": false,
       "bid": 400.0,
-      "ask": 898.0,
+      "ask": 892.0,
       "dayBidChange": 0.0958904109589041,
       "daySupplyChange": 0.0,
       "weekBidChange": -0.37402190923317685,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:24:25.372221+00:00"
+      "lastUpdated": "2026-12-29T16:14:04.340066+00:00"
     },
     "Santa Beard": {
       "supply": 903.0,
@@ -2751,12 +2751,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/116541",
       "inStore": false,
       "bid": 239.0,
-      "ask": 398.0,
+      "ask": 426.0,
       "dayBidChange": 0.484472049689441,
-      "daySupplyChange": 0.0673758865248227,
+      "daySupplyChange": 0.0,
       "weekBidChange": 0.8527131782945736,
-      "weekSupplyChange": 0.8773388773388774,
-      "lastUpdated": "2026-12-29T05:24:28.302114+00:00"
+      "weekSupplyChange": 0.7332053742802304,
+      "lastUpdated": "2026-12-29T16:14:07.202783+00:00"
     },
     "Elf Shirt": {
       "supply": 491.0,
@@ -2766,11 +2766,11 @@
       "inStore": false,
       "bid": 519.0,
       "ask": 0.0,
-      "dayBidChange": 0.4828571428571429,
-      "daySupplyChange": 0.10089686098654709,
+      "dayBidChange": 0.17687074829931973,
+      "daySupplyChange": 0.0,
       "weekBidChange": 0.6688102893890675,
-      "weekSupplyChange": 0.9105058365758755,
-      "lastUpdated": "2026-12-29T05:24:31.289722+00:00"
+      "weekSupplyChange": 0.8598484848484849,
+      "lastUpdated": "2026-12-29T16:14:10.112023+00:00"
     },
     "Elf Pants": {
       "supply": 475.0,
@@ -2780,11 +2780,11 @@
       "inStore": false,
       "bid": 519.0,
       "ask": 0.0,
-      "dayBidChange": 0.4828571428571429,
-      "daySupplyChange": 0.10208816705336426,
+      "dayBidChange": 0.17687074829931973,
+      "daySupplyChange": 0.0,
       "weekBidChange": 0.6688102893890675,
-      "weekSupplyChange": 0.85546875,
-      "lastUpdated": "2026-12-29T05:24:34.256138+00:00"
+      "weekSupplyChange": 0.8060836501901141,
+      "lastUpdated": "2026-12-29T16:14:12.939993+00:00"
     },
     "Elf Hat": {
       "supply": 574.0,
@@ -2794,11 +2794,11 @@
       "inStore": false,
       "bid": 519.0,
       "ask": 0.0,
-      "dayBidChange": 0.4828571428571429,
-      "daySupplyChange": 0.1189083820662768,
+      "dayBidChange": 0.2814814814814815,
+      "daySupplyChange": 0.0,
       "weekBidChange": 0.6688102893890675,
-      "weekSupplyChange": 1.0797101449275361,
-      "lastUpdated": "2026-12-29T05:24:37.188352+00:00"
+      "weekSupplyChange": 1.0354609929078014,
+      "lastUpdated": "2026-12-29T16:14:15.764593+00:00"
     },
     "Woolly Penguin Earmuffs": {
       "supply": 453.0,
@@ -2807,12 +2807,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/424632",
       "inStore": false,
       "bid": 736.0,
-      "ask": 1067.0,
-      "dayBidChange": 1.944,
-      "daySupplyChange": 0.10218978102189781,
+      "ask": 1066.0,
+      "dayBidChange": 0.2912280701754386,
+      "daySupplyChange": 0.0,
       "weekBidChange": 2.698492462311558,
-      "weekSupplyChange": 1.1267605633802817,
-      "lastUpdated": "2026-12-29T05:24:40.102418+00:00"
+      "weekSupplyChange": 1.0684931506849316,
+      "lastUpdated": "2026-12-29T16:14:18.615870+00:00"
     },
     "Tangled Christmas Lights": {
       "supply": 601.0,
@@ -2823,10 +2823,10 @@
       "bid": 489.0,
       "ask": 817.0,
       "dayBidChange": 0.956,
-      "daySupplyChange": 0.050699300699300696,
-      "weekBidChange": 1.4572864321608041,
-      "weekSupplyChange": 0.7573099415204678,
-      "lastUpdated": "2026-12-29T05:24:43.004761+00:00"
+      "daySupplyChange": 0.0,
+      "weekBidChange": 1.4328358208955223,
+      "weekSupplyChange": 0.7270114942528736,
+      "lastUpdated": "2026-12-29T16:14:21.516549+00:00"
     },
     "Rudolph's Lights Headwear": {
       "supply": 600.0,
@@ -2835,12 +2835,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/992941",
       "inStore": false,
       "bid": 570.0,
-      "ask": 0.0,
-      "dayBidChange": 0.6285714285714286,
-      "daySupplyChange": 0.09090909090909091,
+      "ask": 765.0,
+      "dayBidChange": 0.04395604395604396,
+      "daySupplyChange": 0.0,
       "weekBidChange": 1.1189591078066914,
-      "weekSupplyChange": 0.7191977077363897,
-      "lastUpdated": "2026-12-29T05:24:45.973288+00:00"
+      "weekSupplyChange": 0.6713091922005571,
+      "lastUpdated": "2026-12-29T16:14:24.368662+00:00"
     },
     "Snowman Earrings": {
       "supply": 480.0,
@@ -2849,12 +2849,12 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/977350",
       "inStore": false,
       "bid": 210.0,
-      "ask": 710.0,
+      "ask": 708.0,
       "dayBidChange": 0.4,
-      "daySupplyChange": 0.06430155210643015,
+      "daySupplyChange": 0.0,
       "weekBidChange": 1.441860465116279,
-      "weekSupplyChange": 1.4365482233502538,
-      "lastUpdated": "2026-12-29T05:24:48.948679+00:00"
+      "weekSupplyChange": 1.3414634146341464,
+      "lastUpdated": "2026-12-29T16:14:27.213371+00:00"
     },
     "Christmas Ghillie Suit": {
       "supply": 931.0,
@@ -2862,13 +2862,13 @@
       "storePrice": 950,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/680998",
       "inStore": false,
-      "bid": 1325.0,
+      "bid": 1265.0,
       "ask": 1560.0,
-      "dayBidChange": 0.5460910151691949,
-      "daySupplyChange": 0.064,
-      "weekBidChange": 1.0703125,
-      "weekSupplyChange": 0.5673400673400674,
-      "lastUpdated": "2026-12-29T05:24:51.972948+00:00"
+      "dayBidChange": 0.012,
+      "daySupplyChange": 0.0,
+      "weekBidChange": 0.6911764705882353,
+      "weekSupplyChange": 0.5388429752066116,
+      "lastUpdated": "2026-12-29T16:14:30.076575+00:00"
     },
     "Snowman Mittens": {
       "supply": 520.0,
@@ -2877,86 +2877,86 @@
       "storeUrl": "https://store.steampowered.com/buyitem/590830/506322",
       "inStore": false,
       "bid": 489.0,
-      "ask": 927.0,
+      "ask": 926.0,
       "dayBidChange": 0.956,
-      "daySupplyChange": 0.11587982832618025,
+      "daySupplyChange": 0.0,
       "weekBidChange": 2.196078431372549,
-      "weekSupplyChange": 0.7508417508417509,
-      "lastUpdated": "2026-12-29T05:24:54.921164+00:00"
+      "weekSupplyChange": 0.6938110749185668,
+      "lastUpdated": "2026-12-29T16:14:33.023958+00:00"
     },
     "Alien": {
-      "supply": 377.0,
-      "uniqueBuyers": 362,
+      "supply": 379.0,
+      "uniqueBuyers": 364,
       "storePrice": 1300,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/493021",
       "inStore": true,
       "bid": 502.0,
       "ask": 2026.0,
-      "dayBidChange": 0.16203703703703703,
-      "daySupplyChange": 0.04143646408839779,
-      "weekBidChange": 7.366666666666666,
-      "weekSupplyChange": 0.27796610169491526,
-      "lastUpdated": "2026-12-29T05:24:57.883481+00:00"
+      "dayBidChange": 0.08893709327548807,
+      "daySupplyChange": 0.02710027100271003,
+      "weekBidChange": 3.0813008130081303,
+      "weekSupplyChange": 0.2508250825082508,
+      "lastUpdated": "2026-12-29T16:14:35.666736+00:00"
     },
     "Snowman Boots 2026": {
-      "supply": 484.0,
-      "uniqueBuyers": 407,
+      "supply": 487.0,
+      "uniqueBuyers": 410,
       "storePrice": 300,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/195579",
       "inStore": true,
       "bid": 158.0,
-      "ask": 2418.0,
-      "dayBidChange": 0.4766355140186916,
-      "daySupplyChange": 0.08764044943820225,
-      "weekBidChange": 5.076923076923077,
-      "weekSupplyChange": 0.6982456140350877,
-      "lastUpdated": "2026-12-29T05:25:00.357547+00:00"
+      "ask": 2416.0,
+      "dayBidChange": 0.42342342342342343,
+      "daySupplyChange": 0.0405982905982906,
+      "weekBidChange": 2.0980392156862746,
+      "weekSupplyChange": 0.6678082191780822,
+      "lastUpdated": "2026-12-29T16:14:38.057235+00:00"
     },
     "Snowman Pants 2026": {
-      "supply": 485.0,
-      "uniqueBuyers": 390,
+      "supply": 487.0,
+      "uniqueBuyers": 392,
       "storePrice": 300,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/906821",
       "inStore": true,
       "bid": 158.0,
-      "ask": 975.0,
-      "dayBidChange": 0.5047619047619047,
-      "daySupplyChange": 0.0898876404494382,
-      "weekBidChange": 4.851851851851852,
-      "weekSupplyChange": 0.7446043165467626,
-      "lastUpdated": "2026-12-29T05:25:02.879899+00:00"
+      "ask": 974.0,
+      "dayBidChange": 0.2153846153846154,
+      "daySupplyChange": 0.03837953091684435,
+      "weekBidChange": 2.8536585365853657,
+      "weekSupplyChange": 0.7087719298245614,
+      "lastUpdated": "2026-12-29T16:14:40.468765+00:00"
     },
     "Snowman Torso 2026": {
-      "supply": 506.0,
-      "uniqueBuyers": 431,
+      "supply": 510.0,
+      "uniqueBuyers": 434,
       "storePrice": 550,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/446092",
       "inStore": true,
       "bid": 267.0,
-      "ask": 2470.0,
-      "dayBidChange": 0.28365384615384615,
-      "daySupplyChange": 0.09287257019438445,
+      "ask": 2469.0,
+      "dayBidChange": 0.15086206896551724,
+      "daySupplyChange": 0.04294478527607362,
       "weekBidChange": 5.357142857142857,
-      "weekSupplyChange": 0.6270096463022508,
-      "lastUpdated": "2026-12-29T05:25:05.401185+00:00"
+      "weekSupplyChange": 0.6037735849056604,
+      "lastUpdated": "2026-12-29T16:14:42.911311+00:00"
     },
     "Snowman Head 2026": {
-      "supply": 516.0,
-      "uniqueBuyers": 444,
+      "supply": 520.0,
+      "uniqueBuyers": 448,
       "storePrice": 1000,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/56554",
       "inStore": true,
-      "bid": 800.0,
-      "ask": 2521.0,
-      "dayBidChange": 0.7316017316017316,
-      "daySupplyChange": 0.09322033898305085,
-      "weekBidChange": 5.722689075630252,
-      "weekSupplyChange": 0.6125,
-      "lastUpdated": "2026-12-29T05:25:07.859226+00:00"
+      "bid": 799.0,
+      "ask": 2520.0,
+      "dayBidChange": 0.03363518758085381,
+      "daySupplyChange": 0.04208416833667335,
+      "weekBidChange": 5.714285714285714,
+      "weekSupplyChange": 0.5853658536585366,
+      "lastUpdated": "2026-12-29T16:14:45.262881+00:00"
     },
     "Reading Glasses": {
-      "supply": 92.0,
-      "uniqueBuyers": 60,
+      "supply": 108.0,
+      "uniqueBuyers": 75,
       "storePrice": 300,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/250225",
       "inStore": true,
@@ -2966,11 +2966,11 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:25:10.339148+00:00"
+      "lastUpdated": "2026-12-29T16:14:47.626030+00:00"
     },
     "Alien Rider Costume": {
-      "supply": 98.0,
-      "uniqueBuyers": 66,
+      "supply": 118.0,
+      "uniqueBuyers": 85,
       "storePrice": 1000,
       "storeUrl": "https://store.steampowered.com/buyitem/590830/186737",
       "inStore": true,
@@ -2980,57 +2980,57 @@
       "daySupplyChange": 0.0,
       "weekBidChange": 0.0,
       "weekSupplyChange": 0.0,
-      "lastUpdated": "2026-12-29T05:25:12.822598+00:00"
+      "lastUpdated": "2026-12-29T16:14:50.042575+00:00"
     }
   },
   "currencies": {
     "EUR": {
-      "rate": 1.066894,
-      "dayRateChange": -0.0011739946149785312,
-      "weekRateChange": -0.0018141281191728859,
-      "lastUpdated": "2026-12-29T05:25:14.720329+00:00"
+      "rate": 1.065757,
+      "dayRateChange": -0.0011724373200574796,
+      "weekRateChange": -0.0046900434169888094,
+      "lastUpdated": "2026-12-29T16:14:51.901349+00:00"
     },
     "GBP": {
-      "rate": 1.277857,
-      "dayRateChange": 0.0014051019384607147,
-      "weekRateChange": 0.0014309997170915954,
-      "lastUpdated": "2026-12-29T05:25:14.720329+00:00"
+      "rate": 1.276552,
+      "dayRateChange": 0.0002554406507936889,
+      "weekRateChange": -0.002247099678215469,
+      "lastUpdated": "2026-12-29T16:14:51.901349+00:00"
     },
     "AUD": {
-      "rate": 0.651126,
-      "dayRateChange": 0.0024077763169643696,
-      "weekRateChange": 0.00436219146133405,
-      "lastUpdated": "2026-12-29T05:25:14.720329+00:00"
+      "rate": 0.650999,
+      "dayRateChange": 0.0007809485450220725,
+      "weekRateChange": 0.0001951228505758248,
+      "lastUpdated": "2026-12-29T16:14:51.901349+00:00"
     },
     "CAD": {
-      "rate": 0.696224,
-      "dayRateChange": -0.00017376444147662113,
-      "weekRateChange": -0.00015222667413446281,
-      "lastUpdated": "2026-12-29T05:25:14.720329+00:00"
+      "rate": 0.694816,
+      "dayRateChange": -0.0015003017848418429,
+      "weekRateChange": -0.0038423159415968203,
+      "lastUpdated": "2026-12-29T16:14:51.901349+00:00"
     },
     "CHF": {
-      "rate": 1.155402,
-      "dayRateChange": -0.0012361345467622284,
-      "weekRateChange": 0.0008211674090088897,
-      "lastUpdated": "2026-12-29T05:25:14.720329+00:00"
+      "rate": 1.154121,
+      "dayRateChange": -0.0014544013594024268,
+      "weekRateChange": -0.003058751172622075,
+      "lastUpdated": "2026-12-29T16:14:51.901349+00:00"
     },
     "CNY": {
-      "rate": 0.149853,
-      "dayRateChange": -0.00010675990364929372,
-      "weekRateChange": 0.005036820431650641,
-      "lastUpdated": "2026-12-29T05:25:14.720329+00:00"
+      "rate": 0.150152,
+      "dayRateChange": 0.0015875768774098215,
+      "weekRateChange": 0.0069948829379850724,
+      "lastUpdated": "2026-12-29T16:14:51.901349+00:00"
     },
     "JPY": {
-      "rate": 0.006147,
-      "dayRateChange": -0.0027579493835172813,
-      "weekRateChange": -0.006625727213962547,
-      "lastUpdated": "2026-12-29T05:25:14.720329+00:00"
+      "rate": 0.006149,
+      "dayRateChange": 0.0004881223560038286,
+      "weekRateChange": -0.006463079657456795,
+      "lastUpdated": "2026-12-29T16:14:51.901349+00:00"
     },
     "INR": {
-      "rate": 0.010664,
-      "dayRateChange": -0.0071687924774230215,
-      "weekRateChange": -0.013597262047914121,
-      "lastUpdated": "2026-12-29T05:25:14.720329+00:00"
+      "rate": 0.010687,
+      "dayRateChange": -0.0009348415443581932,
+      "weekRateChange": -0.008443124884022924,
+      "lastUpdated": "2026-12-29T16:14:51.901349+00:00"
     }
   }
 }
